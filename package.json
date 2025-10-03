@@ -1,0 +1,27 @@
+{
+  "name": "my-slidev-presentation",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "dev-ngrok": "npx slidev --host 0.0.0.0 --port 3030 --open",
+    "dev-remote": "npx slidev --host 0.0.0.0 --port 3030 --open --remote",
+    "ngrok": "ngrok http 3030 --host-header='localhost:3030'",
+    "start-ngrok": "npm run dev & sleep 5 && npm run ngrok",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.2.4",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest",
+    "slidev-theme-academic": "^2.1.0",
+    "slidev-theme-penguin": "^2.3.1",
+    "slidev-theme-purplin": "^1.2.0",
+    "vue": "^3.5.21",
+    "@iconify-json/carbon": "^1.2.8",
+    "@iconify-json/logos": "^1.2.4",
+    "@iconify-json/devicon": "^1.2.24",
+    "@iconify-json/ri": "^1.2.5"
+  }
+}
